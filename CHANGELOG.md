@@ -10,6 +10,11 @@ the version's GitHub Release.
 
 ## [Unreleased]
 
+### Fixed
+
+- An error of Gladys right after the connection (restart, too many requests) no
+  longer stops the integration.
+
 ## [0.0.4] - 2026-11-16
 
 - Maintenance release, no functional change.
